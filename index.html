@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novus Solutions | IT Excellence</title>
+    <meta name="description" content="Novus Solutions - Premier IT Company offering Web Development, Mobile App Development, and Digital Marketing services.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="navbar" class="glass-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">Novus</span> <span class="logo-dot">.</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="badge">Next-Gen IT Solutions</div>
+                <h1 class="hero-title">Empowering Your Digital <br><span class="gradient-text">Future</span></h1>
+                <p class="hero-subtitle">Novus Solutions transforms ideas into cutting-edge digital experiences. We specialize in bespoke Web & Mobile development and data-driven Digital Marketing.</p>
+                <div class="hero-actions">
+                    <a href="#services" class="btn btn-primary">Discover Our Services</a>
+                    <a href="#projects" class="btn btn-secondary">View Projects</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="glow-orb"></div>
+                <div class="glass-card mockup-card floating">
+                    <i class="fas fa-code"></i>
+                    <h3>Innovative Tech</h3>
+                    <p>Building for tomorrow.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="section services">
+            <div class="section-header">
+                <h2>Our <span class="gradient-text">Services</span></h2>
+                <p>Comprehensive solutions tailored to scale your business.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Web Development</h3>
+                    <p>High-performance, responsive, and secure web applications built with modern frameworks to engage your users seamlessly.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>Mobile App Development</h3>
+                    <p>Native and cross-platform mobile experiences designed to deliver intuitive functionality on iOS and Android devices.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-bullhorn"></i></div>
+                    <h3>Digital Marketing</h3>
+                    <p>Data-driven strategies, SEO, and social media campaigns designed to expand your reach and skyrocket conversions.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section projects">
+            <div class="section-header">
+                <h2>Featured <span class="gradient-text">Projects</span></h2>
+                <p>A glimpse into our recent successful deployments.</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/haya_cafe.png" alt="Haya Cafe Project">
+                        <div class="project-overlay">
+                            <a href="http://hayacafe.pythonanywhere.com/" target="_blank" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Live Site</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Haya Cafe</h3>
+                        <p>A modern, interactive website for a premium cafe, featuring a warm design and seamless user experience.</p>
+                        <div class="tags">
+                            <span>Web Dev</span>
+                            <span>UI/UX</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/propvista.png" alt="PropVista Project">
+                        <div class="project-overlay">
+                            <a href="http://propvista.pythonanywhere.com/" target="_blank" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Live Site</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>PropVista</h3>
+                        <p>A comprehensive real estate platform with advanced property search and elegant, sleek dark mode aesthetics.</p>
+                        <div class="tags">
+                            <span>Web App</span>
+                            <span>Real Estate</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+            <div class="contact-container glass-card">
+                <div class="contact-info">
+                    <h2>Let's build something <span class="gradient-text">amazing.</span></h2>
+                    <p>Ready to elevate your digital presence? Reach out to our team today.</p>
+                    <div class="info-items">
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>Novussolutions@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder="Your Email">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required placeholder="Tell us about your project..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo">
+                <span class="logo-text">Novus</span> <span class="logo-dot">.</span>
+            </div>
+            <p>&copy; 2026 Novus Solutions. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
